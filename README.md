@@ -1,11 +1,26 @@
-<div align="center">
+# Halden Studio — Official Website (Phase 1)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Public-facing website for Halden Studio, built with Next.js App Router (static export), TypeScript, Tailwind CSS, and Cloudflare Pages Functions.
 
-  <h1>Built with AI Studio</h2>
+## Local Development
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Runs Next.js on `http://0.0.0.0:3000` with local `/api/contact` support via `dev-server.ts`.
 
-</div>
+## Verification Commands
+
+- `npm run typecheck` — TypeScript strict validation (`tsc --noEmit`)
+- `npm run lint` — ESLint checks (`eslint .`)
+- `npm test` — Unit tests for validation, security checks, and contact API (`tsx --test tests/*.test.ts`)
+- `npm run build` — Static production export (`next build` -> `out/`)
+
+## Documentation
+
+- `docs/architecture.md` — Application structure and static-export architecture
+- `docs/security.md` — Input validation, Turnstile, rate limiting, and CSP headers
+- `docs/deployment.md` — Cloudflare Pages, Resend, and optional D1 setup
+- `docs/future-roadmap.md` — Planned post-Phase 1 platform phases

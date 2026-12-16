@@ -1,0 +1,14 @@
+name = "halden-studio-website"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "out"
+
+[vars]
+# Non-secret defaults can be configured in Cloudflare Pages dashboard.
+# Secrets (RESEND_API_KEY, TURNSTILE_SECRET_KEY, CONTACT_DESTINATION_EMAIL, CONTACT_FROM_EMAIL)
+# must be added via Cloudflare Pages Settings -> Environment Variables (encrypted).
+
+# Optional Cloudflare D1 lead storage binding:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "halden_leads"
+# database_id = "<YOUR_D1_DATABASE_ID>"
